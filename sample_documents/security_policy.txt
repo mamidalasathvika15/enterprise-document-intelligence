@@ -1,0 +1,4 @@
+NORTHSTAR LABS — SAMPLE INFORMATION SECURITY POLICY (fictional)
+Password review: Passwords and account access permissions must be reviewed every 90 days. Multi-factor authentication is mandatory for all administrative accounts.
+Incident response: Suspected security incidents must be reported to the security team within one hour of discovery.
+Data classification: Confidential files must be encrypted at rest and in transit. Sharing confidential data with external AI services requires explicit authorization.

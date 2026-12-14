@@ -1,0 +1,22 @@
+services:
+  backend:
+    build:
+      context: .
+      args:
+        INSTALL_AI: ${INSTALL_AI:-false}
+    env_file: .env
+    ports:
+      - '127.0.0.1:8003:8000'
+    volumes:
+      - edia_data:/app/data
+  frontend:
+    build: .
+    environment:
+      EDIA_API_URL: http://backend:8000
+    command: ['python','-m','streamlit','run','frontend/app.py','--server.address','0.0.0.0']
+    ports:
+      - '127.0.0.1:8504:8501'
+    depends_on:
+      - backend
+volumes:
+  edia_data:

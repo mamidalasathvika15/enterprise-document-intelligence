@@ -1,0 +1,4 @@
+-r requirements.txt
+chromadb>=1.0.10,<2
+sentence-transformers>=3.3,<6
+google-genai>=1.30,<3

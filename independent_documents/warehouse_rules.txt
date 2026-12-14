@@ -1,0 +1,1 @@
+Fictional MAPLE warehouse operations. Morning shipment pickup begins at 08:00 and ends at 10:30. A shipment may contain at most 25 cartons. Each carton must be under 18 kilograms. Record the courier reference before dispatch. Damaged cartons require inspection by the floor supervisor. The rules do not specify international shipping fees.

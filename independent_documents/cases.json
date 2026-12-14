@@ -1,0 +1,120 @@
+[
+  {
+    "category": "direct",
+    "question": "How frequently does the logger measure temperature?",
+    "expected_documents": [
+      "device_manual.txt"
+    ],
+    "reference_answer": "Every 15 seconds."
+  },
+  {
+    "category": "paraphrase",
+    "question": "Which warning tells me to change the power cell?",
+    "expected_documents": [
+      "device_manual.txt"
+    ],
+    "reference_answer": "Amber flashing status light."
+  },
+  {
+    "category": "reasoning",
+    "question": "Can the logger operate at 50 degrees Celsius?",
+    "expected_documents": [
+      "device_manual.txt"
+    ],
+    "reference_answer": "No, maximum operating temperature is 45 degrees Celsius."
+  },
+  {
+    "category": "direct",
+    "question": "How long do the cultures stay in incubation?",
+    "expected_documents": [
+      "lab_protocol.txt"
+    ],
+    "reference_answer": "18 hours."
+  },
+  {
+    "category": "paraphrase",
+    "question": "Where should leftover reagent be kept temperature-wise?",
+    "expected_documents": [
+      "lab_protocol.txt"
+    ],
+    "reference_answer": "4 degrees Celsius."
+  },
+  {
+    "category": "direct",
+    "question": "What information goes on a sample label?",
+    "expected_documents": [
+      "lab_protocol.txt"
+    ],
+    "reference_answer": "Unique sample identifier and collection date."
+  },
+  {
+    "category": "direct",
+    "question": "When does morning collection finish?",
+    "expected_documents": [
+      "warehouse_rules.txt"
+    ],
+    "reference_answer": "10:30."
+  },
+  {
+    "category": "reasoning",
+    "question": "May I send 30 cartons in one shipment?",
+    "expected_documents": [
+      "warehouse_rules.txt"
+    ],
+    "reference_answer": "No, at most 25 cartons."
+  },
+  {
+    "category": "multi_document",
+    "question": "When must the sensor be calibrated, and how long should cultures incubate?",
+    "expected_documents": [
+      "device_manual.txt",
+      "lab_protocol.txt"
+    ],
+    "reference_answer": "Every six months; 18 hours."
+  },
+  {
+    "category": "multi_document",
+    "question": "Compare the logger sampling interval with the time needed for laboratory incubation and the morning pickup start.",
+    "expected_documents": [
+      "device_manual.txt",
+      "lab_protocol.txt",
+      "warehouse_rules.txt"
+    ],
+    "reference_answer": "15 seconds; 18 hours; 08:00."
+  },
+  {
+    "category": "multi_document",
+    "question": "What temperature should unused reagent be stored at and what is the maximum weight per carton?",
+    "expected_documents": [
+      "lab_protocol.txt",
+      "warehouse_rules.txt"
+    ],
+    "reference_answer": "4 degrees Celsius; under 18 kg."
+  },
+  {
+    "category": "calculation",
+    "question": "How many cartons could two shipments hold at the maximum?",
+    "expected_documents": [
+      "warehouse_rules.txt"
+    ],
+    "reference_answer": "50 cartons."
+  },
+  {
+    "category": "unsupported",
+    "question": "How much does a replacement logger battery cost?",
+    "expected_documents": [],
+    "reference_answer": "Not specified."
+  },
+  {
+    "category": "unsupported",
+    "question": "Which antibiotic is added to the cultures?",
+    "expected_documents": [],
+    "reference_answer": "Not specified."
+  },
+  {
+    "category": "unsupported",
+    "question": "What is the warehouse weekend closing time?",
+    "expected_documents": [],
+    "reference_answer": "Not specified."
+  }
+]

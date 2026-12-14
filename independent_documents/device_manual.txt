@@ -1,0 +1,1 @@
+Fictional ORION sensor manual. The data logger samples temperature every 15 seconds. Replace the lithium battery when the status light flashes amber. Operating temperature ranges from -10 to 45 degrees Celsius. Calibrate the sensor every six months. The logger stores 4000 readings locally. The manual does not specify an IP rating.

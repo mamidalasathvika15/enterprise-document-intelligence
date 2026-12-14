@@ -1,0 +1,1 @@
+Fictional ALDER laboratory protocol. Incubate cultures at 37 degrees Celsius for 18 hours. Label each sample with a unique sample identifier and collection date. Store unused reagent at 4 degrees Celsius. Discard samples if contamination is visible. Use sterile glass tubes. The protocol does not specify a reagent expiry date.
