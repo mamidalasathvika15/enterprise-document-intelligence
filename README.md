@@ -63,3 +63,22 @@ Use unique file names and independent unseen questions. Report Recall@5 and full
 Run `& $py -m pytest -q`. In the build environment, all 50 tests passed (41 regression + 9 new); tests use local SQLite and simulated planner/generator outputs, not live Gemini/ChromaDB. Python compilation passed. Windows launcher, actual Gemini JSON output, live embedding search and Streamlit browser execution require verification. The new retrieval scores have not been measured yet. V3.1 does not guarantee answers to all questions; scanned PDFs need OCR; tables/charts and very long documents remain limited. No internet research tool or ungrounded external answers. Workspace roles are shared-library permissions, not per-document ACLs. Not a hardened production deployment. Use authorized/non-sensitive documents: AI mode transmits questions, relevant history and retrieved excerpts to Gemini. Do not deploy publicly without additional security controls.
 
 Docker configuration is included for local use, not verified in this build. For AI container mode set `INSTALL_AI=true` before building and supply local `.env`; bootstrap first with `docker compose run --rm backend python -m backend.bootstrap`, then `docker compose up --build`.
+## Application Screenshots
+
+### 1. Secure Authentication
+![Login](screenshots/login.png)
+
+### 2. Enterprise Document Intelligence Workspace
+![Dashboard](screenshots/dashboard.png)
+
+### 3. Multi-Document Reasoning
+![Multi-Document Reasoning](screenshots/multi-document.png)
+
+### 4. Dynamic Query Planning and Evidence Verification
+![Query Planning](screenshots/query-planning.png)
+
+### 5. Intelligent Document Summarization
+![Summarization](screenshots/summarization.png)
+
+### 6. LLM Monitoring and Observability
+![Monitoring](screenshots/monitoring.png)
